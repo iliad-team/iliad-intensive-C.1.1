@@ -3,10 +3,10 @@
 Slides: https://docs.google.com/viewer?url=https://raw.githubusercontent.com/iliad-team/iliad-intensive-C.1.1/main/lectures/01_a_ml_foundations/output/slides.pdf
 
 Exercises:
-1. Pytorch basics: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/01_pytorch_basics/notebook.ipynb
+1. PyTorch basics: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/01_pytorch_basics/notebook.ipynb
 2. Optimizers: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/02_optimizers/notebook.ipynb
 3. Architectures: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/03_architectures/notebook.ipynb
-4. Tensorflow playground: https://playground.tensorflow.org/
+4. TensorFlow playground: https://playground.tensorflow.org/
 5. MLP: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/04_mlp/notebook.ipynb
 6. Attention: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/05_attention/notebook.ipynb
 7. RLHF: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/06_rlhf/notebook.ipynb
