@@ -1,12 +1,12 @@
 # ML Engineering Foundations
 
-Slides: https://docs.google.com/viewer?url=https://raw.githubusercontent.com/iliad-team/iliad-intensive-C.1.1/main/lectures/01_a_ml_foundations/output/slides.pdf
+Slides: https://iliad-intensive.org/downloads/intro-to-ml-engineering/intro-to-ml-engineering-slides.pdf
 
 Exercises:
-1. Pytorch basics: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/01_pytorch_basics/notebook.ipynb
+1. PyTorch basics: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/01_pytorch_basics/notebook.ipynb
 2. Optimizers: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/02_optimizers/notebook.ipynb
 3. Architectures: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/03_architectures/notebook.ipynb
-4. Tensorflow playground: https://playground.tensorflow.org/
+4. TensorFlow playground: https://playground.tensorflow.org/
 5. MLP: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/04_mlp/notebook.ipynb
 6. Attention: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/05_attention/notebook.ipynb
 7. RLHF: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/06_rlhf/notebook.ipynb
@@ -23,9 +23,9 @@ cd iliad-intensive-C.1.3
 Then check out each exercise branch one at a time and complete it:
 
 ```
-git checkout claude_code_exercise/01
-git checkout claude_code_exercise/02
-git checkout claude_code_exercise/03
+git checkout exercise-1
+git checkout exercise-2
+git checkout exercise-3
 ```
 
 Final project: replicate a version of Figure 1 from one of these papers:

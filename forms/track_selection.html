@@ -242,7 +242,7 @@ function updateStepNumbers() {
 function initSortable() {
   let shuffled = shuffle(TRAINING_STEPS);
   // Make sure it's not accidentally in the right order
-  while (shuffled.every((s, i) => s.id === i)) shuffled = shuffle(TRAINING_STEPS);
+  while (isValidOrder(shuffled.map(s => s.id))) shuffled = shuffle(TRAINING_STEPS);
 
   sortableList.innerHTML = '';
   shuffled.forEach((step, i) => {
@@ -337,7 +337,13 @@ function initSortable() {
 
 function getSortableScore() {
   const order = [...sortableList.querySelectorAll('.sortable-item')].map(el => +el.dataset.id);
-  return order.every((v, i) => v === i) ? 1 : 0;
+  return isValidOrder(order) ? 1 : 0;
+}
+
+// zero_grad() may stand anywhere except between backward() and step()
+function isValidOrder(order) {
+  const rest = order.filter(id => id !== 0);
+  return rest.every((id, i) => id === i + 1) && order.indexOf(0) !== 3;
 }
 
 initSortable();

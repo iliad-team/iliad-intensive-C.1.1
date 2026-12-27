@@ -87,7 +87,7 @@ questions:
       - "I don't know"
     correct: 1
 
-  - title: "10. An MLP with 10 stacked linear layers and no nonlinearities is exactly as expressive as:"
+  - title: "10. An MLP with 10 stacked linear layers of equal width and no nonlinearities is exactly as expressive as:"
     choices:
       - "A single linear layer"
       - "A 2-layer MLP with ReLU, if the hidden layers are wide enough"
@@ -96,7 +96,7 @@ questions:
       - "I don't know"
     correct: 0
 
-  - title: "11. A single-hidden-layer network can already approximate any continuous function arbitrarily well. Why use deep networks at all?"
+  - title: "11. With a suitable activation function, a single-hidden-layer network can already approximate any continuous function on a compact set arbitrarily well. Why use deep networks at all?"
     choices:
       - "The universality theorem only holds for sigmoid activations, which are obsolete"
       - "The required width can blow up exponentially; depth lets the network build features that compose and get reused (edges -> ears -> dog)"
@@ -107,7 +107,7 @@ questions:
 
   - title: "12. A residual block computes y = x + f(x). Why does this combat vanishing gradients?"
     choices:
-      - "dy/dx = I + df/dx: the identity term gives gradients a direct path back, so the product over many layers cannot shrink to zero"
+      - "dy/dx = I + df/dx: the identity term gives gradients a direct path back, so the product over many layers is unlikely to shrink to zero"
       - "It constrains f(x) to stay small, which keeps all gradients bounded"
       - "It halves the effective depth of the network"
       - "The addition renormalizes the activations to unit variance at every layer"
