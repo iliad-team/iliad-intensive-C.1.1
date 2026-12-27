@@ -107,7 +107,7 @@ questions:
 
   - title: "12. A residual block computes y = x + f(x). Why does this combat vanishing gradients?"
     choices:
-      - "dy/dx = I + df/dx: the identity term gives gradients a direct path back, so the product over many layers cannot shrink to zero"
+      - "dy/dx = I + df/dx: the identity term gives gradients a direct path back, so the product over many layers is unlikely to shrink to zero"
       - "It constrains f(x) to stay small, which keeps all gradients bounded"
       - "It halves the effective depth of the network"
       - "The addition renormalizes the activations to unit variance at every layer"
