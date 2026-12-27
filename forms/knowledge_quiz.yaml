@@ -96,7 +96,7 @@ questions:
       - "I don't know"
     correct: 0
 
-  - title: "11. A single-hidden-layer network can already approximate any continuous function arbitrarily well. Why use deep networks at all?"
+  - title: "11. With a suitable activation function, a single-hidden-layer network can already approximate any continuous function on a compact set arbitrarily well. Why use deep networks at all?"
     choices:
       - "The universality theorem only holds for sigmoid activations, which are obsolete"
       - "The required width can blow up exponentially; depth lets the network build features that compose and get reused (edges -> ears -> dog)"
