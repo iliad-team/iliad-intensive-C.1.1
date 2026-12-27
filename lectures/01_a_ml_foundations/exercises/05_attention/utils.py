@@ -1,4 +1,4 @@
-"""Test functions for Lecture 02: Attention exercise."""
+"""Test functions for Lecture 01a: Attention exercise."""
 import torch
 import torch.nn as nn
 import einops

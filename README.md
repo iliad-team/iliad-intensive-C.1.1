@@ -1,6 +1,6 @@
 # ML Engineering Foundations
 
-Slides: https://docs.google.com/viewer?url=https://raw.githubusercontent.com/iliad-team/iliad-intensive-C.1.1/main/lectures/01_a_ml_foundations/output/slides.pdf
+Slides: https://iliad-intensive.org/downloads/intro-to-ml-engineering/intro-to-ml-engineering-slides.pdf
 
 Exercises:
 1. PyTorch basics: https://colab.research.google.com/github/iliad-team/iliad-intensive-C.1.1/blob/main/lectures/01_a_ml_foundations/exercises/01_pytorch_basics/notebook.ipynb

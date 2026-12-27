@@ -1,4 +1,4 @@
-"""Test functions for Lecture 02: MLP exercise."""
+"""Test functions for Lecture 01a: MLP exercise."""
 import torch
 import torch.nn as nn
 import einops
