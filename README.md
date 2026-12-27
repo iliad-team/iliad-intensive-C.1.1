@@ -23,9 +23,9 @@ cd iliad-intensive-C.1.3
 Then check out each exercise branch one at a time and complete it:
 
 ```
-git checkout claude_code_exercise/01
-git checkout claude_code_exercise/02
-git checkout claude_code_exercise/03
+git checkout exercise-1
+git checkout exercise-2
+git checkout exercise-3
 ```
 
 Final project: replicate a version of Figure 1 from one of these papers:
