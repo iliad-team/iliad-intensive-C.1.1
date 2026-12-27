@@ -87,7 +87,7 @@ questions:
       - "I don't know"
     correct: 1
 
-  - title: "10. An MLP with 10 stacked linear layers and no nonlinearities is exactly as expressive as:"
+  - title: "10. An MLP with 10 stacked linear layers of equal width and no nonlinearities is exactly as expressive as:"
     choices:
       - "A single linear layer"
       - "A 2-layer MLP with ReLU, if the hidden layers are wide enough"
