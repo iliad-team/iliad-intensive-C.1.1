@@ -91,6 +91,9 @@ def test_single_head_attention(AttentionClass, d_model=32, d_head=16):
     print("Testing single-head attention...", end=" ")
     torch.manual_seed(42)
     attn = AttentionClass(d_model=d_model, d_head=d_head)
+    # Weights of 0.02 give scores near 0, which would hide a wrong scaling factor
+    for W in (attn.W_Q, attn.W_K, attn.W_V, attn.W_O):
+        W.data *= 10
 
     W_Q = attn.W_Q.data.clone()
     W_K = attn.W_K.data.clone()
