@@ -105,7 +105,8 @@ def test_adam(AdamClass):
     p2 = torch.tensor([-1.0, 2.0], requires_grad=True)
     traj2 = optimize(rosenbrocks_banana, p2,
                      torch.optim.Adam([p2], lr=0.001, betas=(0.9, 0.999), eps=1e-8), 100)
-    if torch.allclose(traj1, traj2, atol=1e-3):
+    # atol=1e-3 would accept an off-by-one in the bias correction (t+1 instead of t)
+    if torch.allclose(traj1, traj2, atol=1e-5):
         print("PASS")
     else:
         print(f"FAIL (max diff: {(traj1 - traj2).abs().max():.2e})")
